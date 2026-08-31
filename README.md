@@ -9,6 +9,18 @@ Useful for load testing, soak testing, and demoing dispatch-based workflows.
 The behaviour is specified under
 [`openspec/`](openspec/changes/add-nomad-dispatcher/).
 
+
+## Disclaimer
+
+This was wholly produced via Claude (Sonnet 4.6) with the following prompts:
+
+```
+Create an openspec style specification for a small command line go utility that invokes a Nomad dispatch job through the Nomad API . The app will have command line options to adjust the frequency and rate in which jobs are dispatched. There will be a terminal UI to show user feedback on how the dispatching progresses. The app will continue until the user quits with control-C.
+
+Implement this in go based on the provided spec
+```
+
+
 ## Build
 
 ```bash
